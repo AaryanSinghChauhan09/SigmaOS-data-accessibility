@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-accessibility-maintenance
-description: Maintain SigmaOS-data-accessibility (system): data accessibility model.
+description: "Maintain SigmaOS-data-accessibility (system): data accessibility model."
 ---
 
 # SigmaOS-data-accessibility Maintenance & Parity Skill
