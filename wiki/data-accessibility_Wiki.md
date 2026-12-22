@@ -4,7 +4,7 @@ data accessibility model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-accessibility`
 - **Maturity:** Implemented
 - **Language:** rust
 
